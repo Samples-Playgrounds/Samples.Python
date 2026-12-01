@@ -82,8 +82,15 @@ search:
 
   # remove format to deny access, use lower case.
   # formats: [html, csv, json, rss]
+  # Forbidden
+  #   You don't have the permission to access the requested resource. It is either read-protected or not readable 
+  #   by the server.
   formats:
     - html
+    - json
+    - csv
+    - rss
+
 
 server:
   # Is overwritten by ${SEARXNG_PORT} and ${SEARXNG_BIND_ADDRESS}

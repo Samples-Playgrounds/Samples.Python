@@ -1,13 +1,6 @@
 
-```
-docker-compose \
-    -f docker-compose.yml \
-    up
-```
 
-
-open http://127.0.0.1:8080
-
+## Working
 
 ```shell
 docker run \
@@ -19,6 +12,19 @@ docker run \
             docker.io/searxng/searxng:latest
 
 ```
+
+```shell
+open http://127.0.0.1:8080
+```
+
+## NOT Working
+
+```shell
+docker-compose \
+    -f docker-compose.yml \
+    up
+```
+
 
 ```shell
 open http://127.0.0.1:8888
