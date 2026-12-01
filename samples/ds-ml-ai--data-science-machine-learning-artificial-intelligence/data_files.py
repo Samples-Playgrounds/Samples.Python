@@ -2,7 +2,9 @@
 root="../../../../../../../data"
 root_sports_book="/Users/Shared/Projects/e/learning/books/topics/sports/Moljac_Knjiga"
 root_sports_reports_lab_kif="/Users/Shared/Projects/d/hw/apps/Ph4ct3x/gl/Ph4ct3x.Docs/users/lara/diagnostics/kif/"
-
+root_judo="/Users/Shared/Projects/e/personal-private/judo/"
+#root_judo="/Volumes/xFAT-1TB-2/e/personal-private/judo/"
+root_strives_ai="/Users/Shared/Projects/d/strives.ai/gitlab-private/strives.ai.business.data/docs"
 
 #-----------------------------------------------------------------------------------------------------------------------
 # document per local path or URL
@@ -49,13 +51,13 @@ files_documents_book_kif_private = [
 
 
 files_documents_pdfs_strives_ai_private = [
-   "/Users/Shared/Projects/d/strives.ai/gitlab-private/strives.ai.business.data/docs/odabir-partnera/odabirrazvojnogpartnerazastrives_aiplatformu/Aether Signum proposal for Strives_Architecture.pdf",
-   "/Users/Shared/Projects/d/strives.ai/gitlab-private/strives.ai.business.data/docs/odabir-partnera/odabirrazvojnogpartnerazastrives_aiplatformu/Notch proposal for Strives_AI_Architecture and Features.pdf",
-   "/Users/Shared/Projects/d/strives.ai/gitlab-private/strives.ai.business.data/docs/odabir-partnera/odabirrazvojnogpartnerazastrives_aiplatformu/Notch proposal for Strives_Offer.pdf",
-   "/Users/Shared/Projects/d/strives.ai/gitlab-private/strives.ai.business.data/docs/odabir-partnera/odabirrazvojnogpartnerazastrives_aiplatformu/Profico proposal for Strives_Architecture Option A.pdf",
-   "/Users/Shared/Projects/d/strives.ai/gitlab-private/strives.ai.business.data/docs/odabir-partnera/odabirrazvojnogpartnerazastrives_aiplatformu/Profico proposal for Strives_Architecture Option B.pdf",
-   "/Users/Shared/Projects/d/strives.ai/gitlab-private/strives.ai.business.data/docs/odabir-partnera/odabirrazvojnogpartnerazastrives_aiplatformu/Profico proposal for Strives_Offer.pdf",
-   "/Users/Shared/Projects/d/strives.ai/gitlab-private/strives.ai.business.data/docs/Strives.ai_Fundraising Pitch 17032026.pdf",
+   f"{root_strives_ai}/odabir-partnera/odabirrazvojnogpartnerazastrives_aiplatformu/Aether Signum proposal for Strives_Architecture.pdf",
+   f"{root_strives_ai}/odabir-partnera/odabirrazvojnogpartnerazastrives_aiplatformu/Notch proposal for Strives_AI_Architecture and Features.pdf",
+   f"{root_strives_ai}/odabir-partnera/odabirrazvojnogpartnerazastrives_aiplatformu/Notch proposal for Strives_Offer.pdf",
+   f"{root_strives_ai}/odabir-partnera/odabirrazvojnogpartnerazastrives_aiplatformu/Profico proposal for Strives_Architecture Option A.pdf",
+   f"{root_strives_ai}/odabir-partnera/odabirrazvojnogpartnerazastrives_aiplatformu/Profico proposal for Strives_Architecture Option B.pdf",
+   f"{root_strives_ai}/odabir-partnera/odabirrazvojnogpartnerazastrives_aiplatformu/Profico proposal for Strives_Offer.pdf",
+   f"{root_strives_ai}/Strives.ai_Fundraising Pitch 17032026.pdf",
 ]
 files_documents_docx_strives_ai_private = [
    # docx
@@ -75,14 +77,19 @@ files_documents_pdfs_business_projects_private = [
 
 
 files_documents_pdfs_legal_private = [
-   "/Volumes/xFAT-1TB-2/e/personal-private/judo/HJS/01-pravno/DORH/02-kaznena-prijava-koraci/TODO/mails/20251201-03-czm-pravobraniteljica--odgovor-akcijski-plan/docs/MAIL_001119.pdf",
-   "/Volumes/xFAT-1TB-2/e/personal-private/judo/HJS/01-pravno/DORH/02-kaznena-prijava-koraci/TODO/mails/20260399-11-uskok--jk-profectus-frlic/docs/Fwd: MIŠLJENJE: Odluka STK HJS o nastupu na SP za juniore Nassau, BAH.pdf",
-   "/Volumes/xFAT-1TB-2/e/personal-private/judo/HJS/01-pravno/DORH/02-kaznena-prijava-koraci/TODO/mails/20260399-11-uskok--jk-profectus-frlic/docs/Ocitovanje o odluci STK HJS o nastupu na SP za juniore.pdf",
-   "/Volumes/xFAT-1TB-2/e/personal-private/judo/HJS/01-pravno/DORH/02-kaznena-prijava-koraci/TODO/mails/20260399-11-uskok--jk-profectus-frlic/docs/profectus-kaznena/odvjetnica-01.pdf",
-   "/Volumes/xFAT-1TB-2/e/personal-private/judo/HJS/01-pravno/DORH/02-kaznena-prijava-koraci/TODO/mails/20260399-11-uskok--jk-profectus-frlic/docs/profectus-kaznena/odvjetnica-02.pdf",
-   "/Volumes/xFAT-1TB-2/e/personal-private/judo/HJS/01-pravno/DORH/02-kaznena-prijava-koraci/TODO/mails/20260399-11-uskok--jk-profectus-frlic/docs/profectus-kaznena/profectus-odluka.pdf",
-   "/Volumes/xFAT-1TB-2/e/personal-private/judo/HJS/01-pravno/DORH/02-kaznena-prijava-koraci/TODO/mails/20260399-11-uskok--jk-profectus-frlic/docs/profectus-kaznena/ured-drzavne-uprave-jk-profectus-01.pdf",
-   "/Volumes/xFAT-1TB-2/e/personal-private/judo/HJS/01-pravno/DORH/02-kaznena-prijava-koraci/TODO/mails/20260399-11-uskok--jk-profectus-frlic/docs/profectus-kaznena/ured-drzavne-uprave-jk-profectus-02.pdf",
+   f"{root_judo}/DORH/dorh-inspekcija/dopis.600dpi.uncompressed.pdf",
+   f"{root_judo}/DORH/dorh-inspekcija/dopis.600dpi.compressed.pdf",
+   f"{root_judo}/DORH/dorh-inspekcija/dopis.300dpi.compressed.pdf",
+   f"{root_judo}/DORH/dorh-inspekcija/dopis.300dpi.uncompressed.pdf",
+    
+   f"{root_judo}/HJS/01-pravno/DORH/02-kaznena-prijava-koraci/TODO/mails/20251201-03-czm-pravobraniteljica--odgovor-akcijski-plan/docs/MAIL_001119.pdf",
+   f"{root_judo}/HJS/01-pravno/DORH/02-kaznena-prijava-koraci/TODO/mails/20260399-11-uskok--jk-profectus-frlic/docs/Fwd: MIŠLJENJE: Odluka STK HJS o nastupu na SP za juniore Nassau, BAH.pdf",
+   f"{root_judo}/HJS/01-pravno/DORH/02-kaznena-prijava-koraci/TODO/mails/20260399-11-uskok--jk-profectus-frlic/docs/Ocitovanje o odluci STK HJS o nastupu na SP za juniore.pdf",
+   f"{root_judo}/HJS/01-pravno/DORH/02-kaznena-prijava-koraci/TODO/mails/20260399-11-uskok--jk-profectus-frlic/docs/profectus-kaznena/odvjetnica-01.pdf",
+   f"{root_judo}/HJS/01-pravno/DORH/02-kaznena-prijava-koraci/TODO/mails/20260399-11-uskok--jk-profectus-frlic/docs/profectus-kaznena/odvjetnica-02.pdf",
+   f"{root_judo}/HJS/01-pravno/DORH/02-kaznena-prijava-koraci/TODO/mails/20260399-11-uskok--jk-profectus-frlic/docs/profectus-kaznena/profectus-odluka.pdf",
+   f"{root_judo}/HJS/01-pravno/DORH/02-kaznena-prijava-koraci/TODO/mails/20260399-11-uskok--jk-profectus-frlic/docs/profectus-kaznena/ured-drzavne-uprave-jk-profectus-01.pdf",
+   f"{root_judo}/HJS/01-pravno/DORH/02-kaznena-prijava-koraci/TODO/mails/20260399-11-uskok--jk-profectus-frlic/docs/profectus-kaznena/ured-drzavne-uprave-jk-profectus-02.pdf",
 
    "/Users/moljac/Downloads/20250913/Zapisnik OS NZG K-226-2022-48 od 12.02.2024. - Nastavak glavne rasprave dana 12.02.2024. u 10_00 sati.pdf",
 ]

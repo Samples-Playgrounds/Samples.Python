@@ -2,7 +2,7 @@ import os
 
 from glob import glob, iglob
 
-folder_root='../../../../../data/images/'
+folder_root='../../../../../../data/images/'
 
 folders_with_images = [
                         f"{folder_root}/",
